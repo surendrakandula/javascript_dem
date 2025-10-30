@@ -3,7 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
 import ResponsiveDrawer from './Navigation/Sidebar/sidebar';
 // import BasicTable from './Navigation/Body/Table';
-import CompanyCount from './home';
+import CompanyCount from  './home';
 function App() {
   return (
     <Router>
